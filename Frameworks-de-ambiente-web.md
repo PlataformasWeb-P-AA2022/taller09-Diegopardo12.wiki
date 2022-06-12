@@ -1,5 +1,5 @@
 # Clasificación de frameworks de ambiente web según los lenguajes de programación
-Un framework es un esquema o marco que proporciona una infraestructura para desarrollar proyectos con objetivos específicos, una plantilla que sirve como punto de partida para organizar y desarrollar software.
+>Un framework es un esquema o marco que proporciona una infraestructura para desarrollar proyectos con objetivos específicos, una plantilla que sirve como punto de partida para organizar y desarrollar software.
 ## Framework de PHP
 Veremos el Framework de **Laravel**
 ### Ventajas y desventajas de Laravel
