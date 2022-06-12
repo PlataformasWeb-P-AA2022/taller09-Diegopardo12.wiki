@@ -86,3 +86,14 @@ Django~=3.2.10
 
 ## Documentación
 Para consultar la documentación haga clic en [Django](https://docs.djangoproject.com/en/4.0/)
+# Referencias
+
+>Bridges, S. (s.f.). _linuxteaching_. Obtenido de linuxteaching: https://www.linuxteaching.com/article/what_is_django_orm
+
+>Capdevila, A. G. (12 de 07 de 2021). _profile_. Obtenido de profile: https://profile.es/blog/mejores-frameworks-python/
+
+>DEVOPS. (30 de 07 de 2020). _ilimit_. Obtenido de ilimit: https://www.ilimit.com/blog/flask-vs-django/#:~:text=Ventajas%20y%20desventajas%20de%20Django%20y%20Flask&text=Ofrece%20un%20gran%20rendimiento%20y,librer%C3%ADas%20(m%C3%A1s%20de%204000).
+
+>django. (s.f.). _Django_. Obtenido de Django: https://docs.djangoproject.com/en/4.0/
+
+>edix. (19 de 08 de 2021). _edix_. Obtenido de edix: https://www.edix.com/es/instituto/framework/
